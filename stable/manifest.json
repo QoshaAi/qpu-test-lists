@@ -1,0 +1,30 @@
+{
+ "auto_rings": [
+  "test-pc"
+ ],
+ "channel": "stable",
+ "paused": false,
+ "product": "qosha",
+ "schema": 1,
+ "updated": "2026-12-09T00:21:44+00:00",
+ "releases": [
+  {
+   "created": "2026-12-09T00:21:44+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.5/qosha-layer.zip",
+     "sha256": "7ce24e772a15ccfdd35d4a326f8c5d5cb276e986368e5f7dc6817e8080b4b676",
+     "size": 28603749
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "journey base",
+   "rings": [
+    "ren-mac",
+    "test-pc"
+   ],
+   "version": "1.20.67.5"
+  }
+ ]
+}
