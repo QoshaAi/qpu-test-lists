@@ -7,6 +7,24 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-09T00:26:50+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.6/qosha-layer.zip",
+     "sha256": "42571edd0b1f058a8551c67d91df5e4d5d38f4871a8f7dca4f830634c41a0994",
+     "size": 28605533
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "journey T",
+   "rings": [
+    "ren-mac",
+    "test-pc"
+   ],
+   "version": "1.20.67.6"
+  },
+  {
    "created": "2026-12-09T00:21:44+00:00",
    "files": [
     {
@@ -26,5 +44,5 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-09T00:22:36+00:00"
+ "updated": "2026-12-09T00:26:50+00:00"
 }
