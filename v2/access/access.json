@@ -1,8 +1,12 @@
 {
- "issued": "2026-12-09T00:21:35+00:00",
+ "issued": "2026-12-09T02:12:06+00:00",
  "kind": "access",
  "product": "qosha",
- "revoked": [],
+ "revoked": [
+  {
+   "id_hash": "37c4b9a4d7283e00ff5910a6a9a44aa45f50b71aa9e3eb399cd277e1062ad729"
+  }
+ ],
  "schema": 1,
- "seq": 1
+ "seq": 2
 }
